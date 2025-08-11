@@ -89,7 +89,7 @@ We may collect the following information:
 
 ## 7. 문의 (Contact)
 
-- Email: support@yourdomain.com
+- Email: goodybox37@gmail.com
 
 ---
 
